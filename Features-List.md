@@ -21,13 +21,13 @@
 * Logged in users will be able to view their notebooks and their contents.
 * Logged in users will be able to delete their notebooks.
 
+# Future Features
+
 ## 4. Tags
 
 * Logged in users will be able to add tags to their notes for easier searching.
 * Logged in users will be able to update tags on their created notes.
 * Logged in users will be able to delete tags on the created notes.
-
-# Future Features
 
 ## 5. Tasks
 * Logged in users will soon be able to create tasks with dates to be done by.
